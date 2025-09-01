@@ -1,0 +1,22 @@
+{
+  "style": "css",
+  "tailwind": {
+    "css": "src/styles.css",
+    "baseColor": "neutral",
+    "cssVariables": true
+  },
+  "aliases": {
+    "components": "src/app/shared/components",
+    "utils": "src/app/shared/utils"
+  },
+  "designTokens": {
+    "colorScheme": "custom",
+    "primary": "space-cadet",
+    "secondary": "vista-blue",
+    "accent": "tiffany-blue",
+    "neutral": "grays",
+    "success": "viridian",
+    "warning": "ochre",
+    "error": "madder"
+  }
+}
